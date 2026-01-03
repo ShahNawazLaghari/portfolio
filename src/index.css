@@ -1,0 +1,800 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins';
+}
+
+/* Header */
+header {
+  display: flex;
+  width: 100%;
+  box-shadow: rgba(17, 17, 26, 0.1) 0px 1px 0px;
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+  background: #fff;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 10% 2% 10%;
+  width: 100%;
+  z-index: 2000;
+}
+
+.logo {
+  font-size: 30px;
+  font-family: 'Montserrat';
+  font-weight: 900;
+}
+
+
+nav ul li {
+  display: inline-block;
+  list-style-type: none;
+  padding: 10px 20px;
+}
+
+nav ul li a {
+  color: #000;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  font-size: 18px;
+  outline: none;
+}
+
+nav ul li a:hover {
+  color: #757373;
+}
+
+.git {
+  padding: 12px 38px;
+  background: #000;
+  color: #fff;
+  border: 2px solid #000;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.git:hover {
+  color: #000;
+  background: transparent;
+}
+
+/* Hamburger icon */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background-color: #000;
+  transition: all 0.3s ease;
+}
+
+/* Hamburger animation */
+.hamburger.open span:nth-child(1) {
+  transform: rotate(46deg) translate(6px, 5px);
+}
+
+.hamburger.open span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.open span:nth-child(3) {
+  transform: rotate(-46deg) translate(6px, -5px);
+}
+
+
+/* Hero */
+
+.hero {
+  margin-left: 10%;
+  margin-right: 10%;
+  margin-top: 15%;
+  margin-bottom: 20%;
+  display: flex;
+  justify-content: space-around;
+  padding: 30px;
+}
+
+.profile {
+  width: 380px;
+  height: 380px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.heroContent {
+  padding-top: 52px;
+}
+
+.heroContent h1 {
+  font-size: 65px;
+  font-family: 'Montserrat';
+  font-weight: 600;
+  letter-spacing: 5px;
+  border-right: 5px solid #000;
+  white-space: nowrap;
+  overflow: hidden;
+  width: 100%;
+  animation:
+    typing 2s steps(20),
+    cursor .4s step-end infinite alternate;
+}
+
+/* Cursor Animation */
+@keyframes cursor {
+  50% {
+    border-color: transparent
+  }
+}
+
+/* Typing Aanimation */
+@keyframes typing {
+  from {
+    width: 0
+  }
+}
+
+.heroContent p {
+  font-size: 20px;
+  font-weight: 500;
+  padding-left: 6px;
+  padding-top: 8px;
+}
+
+.location {
+  display: flex;
+  align-items: center;
+  padding-top: 12px;
+}
+
+.location p {
+  padding-left: 8px;
+}
+
+.buttons {
+  padding-top: 30px;
+  display: flex;
+  align-items: center;
+}
+
+.buttons a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.project {
+  background: #000;
+  color: #fff;
+  padding: 16px 40px;
+  font-size: 18px;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border: 2px solid #000;
+  font-weight: 500;
+}
+
+.project:hover {
+  color: #000;
+  background: transparent;
+}
+
+.resume {
+  background: transparent;
+  padding: 16px 40px;
+  font-size: 18px;
+  border-radius: 30px;
+  margin-left: 20px;
+  border: 2px solid #000;
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.resume:hover {
+  background: #000;
+  color: #fff;
+}
+
+/* Skills */
+
+.skill {
+  text-align: center;
+  font-size: 50px;
+  font-weight: 600;
+}
+
+#link {
+  cursor: pointer;
+}
+
+.skillz {
+  height: 600px;
+  margin-left: 10%;
+  margin-right: 10%;
+  margin-top: 30px;
+  margin-bottom: 10%;
+}
+
+
+/* Timeline CSS */
+.timeline-container {
+  position: relative;
+  width: 100%;
+  padding: 0px 10% 0px;
+}
+
+.timeline-line {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 80%;
+  margin-left: 10%;
+  border-top: 2px dotted #000;
+  transform: translateY(-50%);
+}
+
+.timeline-ticks {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+}
+
+.tick {
+  position: relative;
+  width: 1px;
+  height: 20px;
+  background-color: #000;
+}
+
+.year-marker {
+  position: absolute;
+  top: -35px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 48px;
+  height: 48px;
+  border: 2px dotted #000;
+  border-radius: 50%;
+  font-size: 12px;
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+}
+
+/* Skill Time Line */
+.skills-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  padding-top: 20px;
+}
+
+.skill-row {
+  position: relative;
+  height: 36px;
+}
+
+.skill-bar {
+  position: absolute;
+  height: 100%;
+  /* background: #b3b3b3; */
+  background: #000;
+  color: white;
+  font-size: 14px;
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-transform: uppercase;
+}
+
+/* Project */
+
+#project {
+  height: 800px;
+  margin-left: 10%;
+  margin-right: 10%;
+}
+
+#project h1 {
+  text-align: center;
+  font-size: 50px;
+  font-weight: 600;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding-top: 30px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #777;
+  width: 400px;
+  padding: 20px;
+  border-radius: 5px;
+}
+
+.card img {
+  border-radius: 5px;
+}
+
+.cardContent {
+  padding-top: 20px;
+  text-align: justify;
+}
+
+.lang {
+  display: flex;
+  justify-content: space-around;
+}
+
+.language {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: 1px solid #444;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.horizontalRule {
+  margin-top: 14px;
+  margin-bottom: 14px;
+}
+
+.cardBtn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.link {
+  background: transparent;
+  border: 2px solid #444;
+  padding: 12px 40px;
+  color: #777;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.link:hover {
+  color: #fff;
+  background: #444;
+}
+
+/* About CSS */
+
+.about {
+  height: 600px;
+  margin-left: 15%;
+  margin-right: 15%;
+  margin-top: 10%;
+  text-align: center;
+}
+
+.abtMe {
+  font-size: 50px;
+}
+
+.about h1 {
+  font-weight: 600;
+  padding-bottom: 30px;
+}
+
+
+.about p {
+  text-align: justify;
+}
+
+/* Contact CSS */
+
+.contact {
+  text-align: center;
+  height: 400px;
+}
+
+.contact h1 {
+  font-weight: 600;
+  font-size: 50px;
+  padding-bottom: 30px;
+}
+
+.contact p {
+  font-size: 50px;
+  line-height: 50px;
+}
+
+.contact .email {
+  font-size: 18px;
+  margin: 40px;
+  padding: 10px 20px;
+  color: #fff;
+  background: #000;
+  display: inline-block;
+  border-radius: 50px;
+}
+
+.info {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Footer CSS */
+
+.footer {
+  display: flex;
+  margin-left: 15%;
+  margin-right: 15%;
+  margin-top: 5%;
+  margin-bottom: 20px;
+  justify-content: space-between;
+}
+
+.footer h3 {
+  font-weight: 400;
+  color: #666;
+}
+
+/* Responsiveness */
+
+@media (max-width: 1700px) {
+  .heroContent h1 {
+    font-size: 50px;
+  }
+
+  .heroContent p {
+    font-size: 16px;
+  }
+
+  .profile {
+    width: 300px;
+    height: 300px;
+  }
+
+  .project {
+    font-size: 16px;
+    padding: 12px 30px;
+  }
+
+  .resume {
+    font-size: 12px 30px;
+    padding: 12px 30px;
+  }
+}
+
+@media (max-width: 1400px) {
+  .heroContent {
+    padding-top: 20px;
+  }
+
+  .heroContent h1 {
+    font-size: 40px;
+  }
+
+  .heroContent p {
+    font-size: 16px;
+  }
+
+  .profile {
+    width: 260px;
+    height: 260px;
+  }
+
+  .project {
+    font-size: 14px;
+    padding: 12px 30px;
+  }
+
+  .resume {
+    font-size: 14px;
+    padding: 12px 30px;
+  }
+
+  .card img {
+    width: 300px;
+    height: 140px;
+  }
+
+  .card2 .lang {
+    padding-top: 50px;
+  }
+}
+
+@media (max-width: 1220px) {
+  .logo {
+    font-size: 22px;  
+  }
+
+  nav ul li a {
+    font-size: 16px;
+  }
+
+  .git {
+    font-size: 12px;
+    padding: 12px 30px;
+  }
+}
+
+@media (max-width: 1100px) {
+  .logo {
+    font-size: 20px;
+  }
+
+  nav ul li a {
+    font-size: 13px;
+  }
+
+  .git {
+    font-size: 10px;
+  }
+
+  .heroContent h1 {
+    font-size: 30px;
+  }
+
+  .heroContent p {
+    font-size: 12px;
+  }
+
+  .profile {
+    width: 230px;
+    height: 230px;
+  }
+
+  .project {
+    font-size: 12px;
+    padding: 12px 20px;
+  }
+
+  .resume {
+    font-size: 12px;
+    padding: 12px 20px;
+  }
+
+  .skill {
+    font-size: 30px;
+  }
+
+  #project h1{
+    font-size: 30px;
+  }
+
+  .abtMe {
+    font-size: 30px;
+  }
+
+  .contact h1{
+    font-size: 30px;
+  }
+
+  .cards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* margin-bottom: 100%; */
+  }
+
+  .about {
+    margin-top: 86%;
+  }
+}
+
+@media (max-width: 930px) {
+  .logo {
+    font-size: 16px;
+  }
+
+  nav ul li a {
+    font-size: 12px;
+  }
+
+  .git {
+    font-size: 10px;
+    padding: 10px 20px;
+  }
+
+  .heroContent {
+    padding-top: 20px;
+  }
+
+  .heroContent h1 {
+    font-size: 24px;
+  }
+
+  .heroContent p {
+    font-size: 12px;
+  }
+
+  .profile {
+    width: 200px;
+    height: 200px;
+  }
+
+  .project {
+    font-size: 10px;
+    padding: 12px 18px;
+  }
+
+  .resume {
+    font-size: 10px;
+    padding: 10px 18px;
+  }
+
+  .about {
+    margin-top: 100%;
+  }
+}
+
+@media (max-width: 880px) {
+
+  .logo {
+    font-size: 18px;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background-color: #fff;
+    flex-direction: row;
+    width: 100%;
+    transform: translateX(100%);
+    transition: transform 0.3s ease;
+    padding: 1rem;
+    text-align: center;
+  }
+
+  .git {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-links.active {
+    transform: translateY(0);
+  }
+
+  .nav-links li {
+    margin: 1rem 0;
+  }
+
+  .hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 36% 5% 20%;
+  }
+
+  .heroContent {
+    padding-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .heroContent h1 {
+    font-size: 26px;
+    padding-left: 40px;
+  }
+
+  .heroContent p {
+    font-size: 14px;
+  }
+
+  .profile {
+    width: 200px;
+    height: 200px;
+  }
+
+  .buttons {
+    display: flex;
+    justify-content: center;
+  }
+
+  .project {
+    font-size: 12px;
+    padding: 8px 14px;
+  }
+
+  .resume {
+    font-size: 12px;
+    padding: 8px 14px;
+  }
+
+  .skill-bar {
+    font-size: 12px;
+  }
+
+  .skill {
+    font-size: 30px;
+  }
+
+  #project h1 {
+    font-size: 30px;
+  }
+
+  .contact {
+    margin-top: 20%;
+    margin-bottom: 20%;
+  }
+
+  .contact h1 {
+    font-size: 30px;
+  }
+
+  .contact p {
+    font-size: 26px;
+  }
+
+  .info .email {
+    font-size: 14px;
+  }
+
+  .footer {
+    font-size: 14px;
+    margin: 3 0px;
+  }
+
+  .about {
+    margin-top: 120%;
+  }
+  .abtMe {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  .heroContent {
+    padding-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .heroContent h1 {
+    font-size: 26px;
+    padding-left: 40px;
+  }
+
+  .heroContent p {
+    font-size: 14px;
+  }
+  .about {
+    margin-top: 160%;
+  }
+}
